@@ -847,6 +847,68 @@ p,li{line-height:1.7}
 /* jarak nama & nombor agent: seragam & lebih lega */
 .agent .photo,.agent .avatar{transform:none!important}.agent h3{margin:20px 0 10px!important;line-height:1.25;transform:none!important}.agent .num,.agent .wa-icon{transform:none!important}
 .agent .num{margin:0 0 20px!important;line-height:1.4;padding-top:2px}
+/* ===== Mobile friendly ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.burger,.x{font-family:system-ui,'Segoe UI Symbol','Apple Symbols','Noto Sans Symbols 2',sans-serif;line-height:1;display:grid;place-items:center}
+.burger{display:none}
+a,button,.chip,.plan-opt{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:900px){.burger{display:grid}.links a{padding:14px 16px}}
+@media(max-width:600px){
+  body{font-size:16px}
+  section{padding:56px 0}
+  .container{width:min(1200px,90%)}
+  .sec-title{font-size:clamp(1.7rem,7.4vw,2.3rem)}
+  .sec-sub{font-size:1rem}
+  nav{top:8px;margin-top:8px;padding:8px 8px 8px 14px}
+  .hero{padding:30px 0 56px}
+  .hero h1{font-size:clamp(1.9rem,8.6vw,2.5rem)}
+  .hero p.lead{font-size:1.02rem}
+  .cta-row{flex-direction:column;align-items:stretch;gap:10px}
+  .cta-row .btn{width:100%}
+  .stat{flex:1 1 calc(50% - 14px);min-width:0;padding:14px 16px}
+  .scene-wrap{min-height:400px}
+  .scene{height:400px;width:min(340px,86vw)}
+  .l-main{inset:120px 80px;font-size:4.6rem}
+  .chip3d{padding:8px 10px;font-size:.72rem}
+  .chip3d .e img{height:64px;max-width:96px}
+  .badge50{width:92px;height:92px;top:150px;right:-8px}
+  .badge50 b{font-size:1.7rem}
+  .banner{padding:24px 18px;border-radius:28px}
+  .cd div{width:68px;padding:12px 4px;border-radius:16px}
+  .cd b{font-size:1.7rem}
+  .why,.promo,.loc-info{padding:22px}
+  .promo .n{font-size:3.2rem}
+  .tools{gap:8px;margin:24px 0 20px}
+  .chip{padding:10px 16px}
+  .search{margin-left:0;min-width:0;width:100%;order:-1}
+  .grid{grid-template-columns:1fr;gap:18px}
+  .ag-grid{grid-template-columns:1fr;gap:18px}
+  .photo{height:300px}
+  .combo-row{padding:14px;gap:6px 10px}
+  .combo-row span:first-child{grid-column:1/-1;font-weight:700}
+  .map{min-height:320px}.map iframe{min-height:304px}
+  .q button{padding:18px}
+  .a{padding:0 18px}
+  .modal{padding:10px;align-items:end}
+  .sheet{padding:24px 18px;max-height:92vh;border-radius:24px}
+  .x{right:12px;top:12px}
+  .m-top{gap:14px;padding-right:44px}
+  .m-top .thumb{width:90px;height:90px;font-size:2.8rem}
+  .plan-opt{padding:14px 16px}
+  .plan-opt .po-l{min-width:0;flex:1 1 100%}
+  .plan-opt .po-r{text-align:left}
+  .plan-opt .po-p{font-size:1.7rem}
+  .welcome .big{font-size:4rem}
+  .gal-main{height:220px}
+  .v360.tall{height:320px}
+  .v360-rot.frames{width:210px;height:250px}
+  footer{padding:44px 0 110px;border-radius:32px 32px 0 0}
+  .fab{width:56px;height:56px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .fab svg{width:28px;height:28px}
+  .pet,.pet-in{width:64px}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom));max-width:90vw;text-align:center}
+  .cursor-glow{display:none}
+}
 </style>
 </head>
 <body>
